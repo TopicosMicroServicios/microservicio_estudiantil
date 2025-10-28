@@ -1,0 +1,634 @@
+2025-10-28 14:19:05 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:19:06 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:19:06 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:19:06 - app.middleware - INFO - middleware.py:240 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:19:06 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:19:06 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:19:06 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:19:06 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:19:06 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:19:06 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:19:06 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:19:06 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:19:06 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:19:35 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /
+2025-10-28 14:19:35 - app.main - INFO - main.py:74 - read_root - Acceso al endpoint raíz
+2025-10-28 14:19:35 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET / - Status: 200 - Tiempo: 0.0039s
+2025-10-28 14:19:35 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /favicon.ico
+2025-10-28 14:19:35 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /favicon.ico - Status: 404 - Tiempo: 0.0032s
+2025-10-28 14:19:48 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /docs
+2025-10-28 14:19:48 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /docs - Status: 200 - Tiempo: 0.0027s
+2025-10-28 14:19:56 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /docs
+2025-10-28 14:19:56 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /docs - Status: 200 - Tiempo: 0.0018s
+2025-10-28 14:21:52 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:21:52 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:21:52 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:21:52 - app.middleware - INFO - middleware.py:240 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:21:52 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:21:52 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:21:52 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:21:52 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:21:52 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:21:52 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:21:52 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:21:52 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:21:52 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:21:55 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /docs
+2025-10-28 14:21:55 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /docs - Status: 200 - Tiempo: 0.0023s
+2025-10-28 14:21:56 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /docs
+2025-10-28 14:21:56 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /docs - Status: 200 - Tiempo: 0.0024s
+2025-10-28 14:21:57 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /docs
+2025-10-28 14:21:57 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /docs - Status: 200 - Tiempo: 0.0023s
+2025-10-28 14:21:57 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /docs
+2025-10-28 14:21:57 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /docs - Status: 200 - Tiempo: 0.0029s
+2025-10-28 14:22:04 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /docs
+2025-10-28 14:22:04 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /docs - Status: 200 - Tiempo: 0.0025s
+2025-10-28 14:22:05 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /docs
+2025-10-28 14:22:05 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /docs - Status: 200 - Tiempo: 0.0021s
+2025-10-28 14:22:11 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /
+2025-10-28 14:22:11 - app.main - INFO - main.py:74 - read_root - Acceso al endpoint raíz
+2025-10-28 14:22:11 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET / - Status: 200 - Tiempo: 0.0065s
+2025-10-28 14:22:12 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /favicon.ico
+2025-10-28 14:22:12 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /favicon.ico - Status: 404 - Tiempo: 0.0019s
+2025-10-28 14:22:17 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /docs
+2025-10-28 14:22:17 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /docs - Status: 200 - Tiempo: 0.0025s
+2025-10-28 14:22:26 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /docs
+2025-10-28 14:22:26 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /docs - Status: 200 - Tiempo: 0.0014s
+2025-10-28 14:22:41 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-10-28 14:22:41 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /.well-known/appspecific/com.chrome.devtools.json - Status: 404 - Tiempo: 0.0024s
+2025-10-28 14:23:24 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /docs
+2025-10-28 14:23:24 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /docs - Status: 200 - Tiempo: 0.0019s
+2025-10-28 14:23:25 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-10-28 14:23:25 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /.well-known/appspecific/com.chrome.devtools.json - Status: 404 - Tiempo: 0.0016s
+2025-10-28 14:23:56 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:23:56 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:23:56 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:23:57 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:23:57 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:23:57 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:23:57 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:23:57 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:23:57 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:23:57 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:23:57 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:23:57 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:23:57 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:23:57 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:23:57 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:23:57 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:24:35 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /docs
+2025-10-28 14:24:35 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /docs - Status: 200 - Tiempo: 0.0023s
+2025-10-28 14:24:35 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-10-28 14:24:35 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /.well-known/appspecific/com.chrome.devtools.json - Status: 404 - Tiempo: 0.0020s
+2025-10-28 14:24:36 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /openapi.json
+2025-10-28 14:24:36 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /openapi.json - Status: 200 - Tiempo: 0.0105s
+2025-10-28 14:24:52 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /docs
+2025-10-28 14:24:52 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /docs - Status: 200 - Tiempo: 0.0028s
+2025-10-28 14:24:52 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /openapi.json
+2025-10-28 14:24:52 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /openapi.json - Status: 200 - Tiempo: 0.0026s
+2025-10-28 14:24:57 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /estudiantes/
+2025-10-28 14:24:57 - app.routers.estudiantes - INFO - estudiantes.py:131 - read_estudiantes - Obteniendo lista de estudiantes con skip=0, limit=100
+2025-10-28 14:24:57 - app.crud.estudiante - INFO - estudiante.py:118 - get_estudiantes - Obteniendo estudiantes con skip=0, limit=100
+2025-10-28 14:24:57 - app.crud.estudiante - INFO - estudiante.py:130 - get_estudiantes - Se obtuvieron 10 estudiantes
+2025-10-28 14:24:57 - app.crud.estudiante - INFO - logging.py:277 - wrapper - get_estudiantes ejecutado en 0.0133 segundos
+2025-10-28 14:24:57 - app.routers.estudiantes - INFO - estudiantes.py:135 - read_estudiantes - Se obtuvieron 10 estudiantes
+2025-10-28 14:24:57 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /estudiantes/ - Status: 200 - Tiempo: 0.0209s
+2025-10-28 14:25:34 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: PUT /estudiantes/RA0001
+2025-10-28 14:25:34 - app.middleware - WARNING - middleware.py:272 - http_exception_handler - HTTP Exception: 403: Not authenticated
+2025-10-28 14:25:34 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: PUT /estudiantes/RA0001 - Status: 403 - Tiempo: 0.0042s
+2025-10-28 14:26:07 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: POST /auth/login-estudiante
+2025-10-28 14:26:07 - app.routers.auth - INFO - auth.py:66 - login_estudiante - Intento de login estudiante para: RA0001
+2025-10-28 14:26:07 - app.routers.auth - INFO - auth.py:78 - login_estudiante - Login estudiante exitoso para: RA0001
+2025-10-28 14:26:07 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: POST /auth/login-estudiante - Status: 200 - Tiempo: 0.1866s
+2025-10-28 14:26:22 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: PUT /estudiantes/RA0001
+2025-10-28 14:26:22 - app.routers.estudiantes - INFO - estudiantes.py:171 - update_estudiante - Actualizando estudiante: RA0001 por usuario: RA0001
+2025-10-28 14:26:22 - app.crud.estudiante - INFO - estudiante.py:229 - update_estudiante - Actualizando estudiante con registro académico: RA0001
+2025-10-28 14:26:22 - app.crud.estudiante - INFO - estudiante.py:258 - update_estudiante - Estudiante actualizado exitosamente: RA0001
+2025-10-28 14:26:22 - app.crud.estudiante - INFO - logging.py:277 - wrapper - update_estudiante ejecutado en 0.0089 segundos
+2025-10-28 14:26:22 - app.routers.estudiantes - INFO - estudiantes.py:180 - update_estudiante - Estudiante actualizado exitosamente: RA0001
+2025-10-28 14:26:22 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: PUT /estudiantes/RA0001 - Status: 200 - Tiempo: 0.0200s
+2025-10-28 14:26:38 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:26:38 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:26:38 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:26:38 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:26:38 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:26:38 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:26:38 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:26:38 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:26:38 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:26:38 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:26:38 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:26:38 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:26:38 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:26:51 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /health
+2025-10-28 14:26:51 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /health - Status: 200 - Tiempo: 0.0033s
+2025-10-28 14:27:08 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:27:08 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:27:08 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:27:08 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:27:09 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:27:09 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:27:09 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:27:09 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:27:09 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:27:09 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:27:09 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:27:09 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:27:09 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:27:09 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:27:09 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:27:09 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:31:36 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:31:36 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:31:36 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:31:37 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:31:37 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:31:37 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:31:37 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:31:37 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:31:37 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:31:37 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:31:37 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:31:37 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:31:37 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:31:37 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:31:37 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:31:37 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:31:52 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:31:52 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:31:52 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:31:53 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:31:53 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:31:53 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:31:53 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:31:53 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:31:53 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:31:53 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:31:53 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:31:53 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:31:53 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:31:53 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:31:53 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:31:53 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:32:18 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:32:18 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:32:18 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:32:18 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:32:19 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:32:19 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:32:19 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:32:19 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:32:19 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:32:19 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:32:19 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:32:19 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:32:19 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:32:19 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:32:19 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:32:19 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:32:39 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:32:39 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:32:39 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:32:40 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:32:40 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:32:40 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:32:40 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:32:40 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:32:40 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:32:40 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:32:40 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:32:40 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:32:40 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:32:40 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:32:40 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:32:40 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:32:49 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:32:49 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:32:49 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:32:50 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:32:50 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:32:50 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:32:50 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:32:50 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:32:50 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:32:50 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:32:50 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:32:50 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:32:50 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:32:50 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:32:50 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:32:50 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:33:20 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:33:20 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:33:20 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:33:21 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:33:22 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:33:22 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:33:22 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:33:22 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:33:22 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:33:22 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:33:22 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:33:22 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:33:22 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:33:22 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:33:22 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:33:22 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:33:32 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:33:32 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:33:32 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:33:33 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:33:34 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:33:34 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:33:34 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:33:34 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:33:34 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:33:34 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:33:34 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:33:34 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:33:34 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:33:34 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:33:34 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:33:34 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:33:43 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:33:43 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:33:43 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:33:44 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:33:44 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:33:44 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:33:44 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:33:44 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:33:44 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:33:44 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:33:44 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:33:44 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:33:44 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:33:44 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:33:44 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:33:44 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:33:54 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:33:54 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:33:54 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:33:55 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:33:55 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:33:55 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:33:55 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:33:55 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:33:55 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:33:55 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:33:55 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:33:55 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:33:55 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:33:55 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:33:55 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:33:55 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:34:05 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:34:05 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:34:05 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:34:05 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:34:06 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:34:06 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:34:06 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:34:06 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:34:06 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:34:06 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:34:06 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:34:06 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:34:06 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:34:06 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:34:06 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:34:06 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:34:19 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:34:19 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:34:19 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:34:19 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:34:20 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:34:20 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:34:20 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:34:20 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:34:20 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:34:20 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:34:20 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:34:20 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:34:20 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:34:20 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:34:20 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:34:20 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:35:00 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:35:00 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:35:00 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:35:01 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:35:01 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:35:01 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:35:01 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:35:01 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:35:01 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:35:01 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:35:01 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:35:01 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:35:01 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:35:01 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:35:01 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:35:01 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:35:19 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:35:19 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:35:19 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:35:20 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:35:37 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:35:56 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:36:03 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:36:35 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:36:36 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:36:36 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:36:36 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:36:36 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:36:36 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:36:36 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:36:36 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:36:36 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:36:36 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:36:36 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:36:36 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:36:36 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:37:21 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:37:21 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:37:21 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:37:22 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:37:22 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:37:22 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:37:22 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:37:22 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:37:22 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:37:22 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:37:22 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:37:22 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:37:22 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:37:22 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:37:22 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:37:22 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:37:35 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:37:35 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:37:35 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:37:36 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:37:36 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:37:36 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:37:36 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:37:36 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:37:36 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:37:36 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:37:36 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:37:36 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:37:36 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:37:36 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:37:36 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:37:36 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:37:46 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:37:46 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:37:46 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:37:46 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:37:47 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:37:47 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:37:47 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:37:47 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:37:47 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:37:47 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:37:47 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:37:47 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:37:47 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:37:47 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:37:47 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:37:47 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:37:59 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:37:59 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:37:59 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:38:00 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:38:00 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:38:00 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:38:00 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:38:00 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:38:00 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:38:00 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:38:00 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:38:00 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:38:00 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:38:00 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:38:00 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:38:00 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:38:12 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:38:12 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:38:12 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:38:13 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:38:13 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:38:13 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:38:13 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:38:14 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:38:14 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:38:14 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:38:14 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:38:14 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:38:14 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:38:14 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:38:14 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:38:14 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:38:37 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:38:37 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:38:37 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:38:38 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:38:38 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:38:39 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:38:39 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:38:39 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:38:39 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:38:39 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:38:39 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:38:39 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:38:39 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:38:39 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:38:39 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:38:39 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:38:53 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:38:53 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:38:53 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:38:54 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:38:54 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:38:54 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:38:54 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:38:54 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:38:54 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:38:54 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:38:54 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:38:54 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:38:54 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:38:54 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:38:54 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:38:54 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:39:06 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:39:06 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:39:06 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:39:07 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:39:07 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:39:07 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:39:07 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:39:07 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:39:07 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:39:07 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:39:07 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:39:07 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:39:07 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:39:07 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:39:07 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:39:07 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:39:18 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:39:18 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:39:18 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:39:19 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:39:19 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:39:19 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:39:19 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:39:19 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:39:19 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:39:19 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:39:19 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:39:19 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:39:19 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:39:19 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:39:19 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:39:19 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:39:30 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:39:30 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:39:30 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:39:31 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:39:31 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:39:31 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:39:31 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:39:31 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:39:31 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:39:31 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:39:31 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:39:31 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:39:31 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:39:31 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:39:31 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:39:31 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:39:40 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:39:40 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:39:40 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:39:41 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:39:41 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:39:41 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:39:41 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:39:41 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:39:41 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:39:41 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:39:41 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:39:41 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:39:41 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:39:41 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:39:41 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:39:41 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:47:12 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:47:12 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:47:12 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:47:13 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:47:13 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:47:13 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:47:13 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:47:13 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:47:13 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:47:13 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:47:13 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:47:13 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:47:13 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:47:13 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:47:13 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:47:13 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:47:24 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:47:24 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:47:24 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:47:25 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:47:25 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:47:25 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:47:25 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:47:25 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:47:25 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:47:25 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:47:25 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:47:25 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:47:25 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:47:25 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:47:25 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:47:25 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:48:08 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:48:09 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:48:09 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:48:09 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:48:09 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:48:09 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:48:09 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:48:09 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:48:09 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:48:09 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:48:09 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:48:09 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:48:09 - app.main - INFO - main.py:104 - startup_event - ==========================================
+2025-10-28 14:48:22 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /docs
+2025-10-28 14:48:22 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /docs - Status: 200 - Tiempo: 0.0029s
+2025-10-28 14:48:22 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /.well-known/appspecific/com.chrome.devtools.json
+2025-10-28 14:48:22 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /.well-known/appspecific/com.chrome.devtools.json - Status: 404 - Tiempo: 0.0025s
+2025-10-28 14:48:22 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /openapi.json
+2025-10-28 14:48:22 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /openapi.json - Status: 200 - Tiempo: 0.0097s
+2025-10-28 14:48:34 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: POST /auth/login-estudiante
+2025-10-28 14:48:34 - app.routers.auth - INFO - auth.py:66 - login_estudiante - Intento de login estudiante para: RA0001
+2025-10-28 14:48:34 - app.routers.auth - INFO - auth.py:78 - login_estudiante - Login estudiante exitoso para: RA0001
+2025-10-28 14:48:34 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: POST /auth/login-estudiante - Status: 200 - Tiempo: 0.1893s
+2025-10-28 14:48:50 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /estudiantes/
+2025-10-28 14:48:50 - app.routers.estudiantes - INFO - estudiantes.py:131 - read_estudiantes - Obteniendo lista de estudiantes con skip=0, limit=100
+2025-10-28 14:48:50 - app.crud.estudiante - INFO - estudiante.py:118 - get_estudiantes - Obteniendo estudiantes con skip=0, limit=100
+2025-10-28 14:48:50 - app.crud.estudiante - INFO - estudiante.py:130 - get_estudiantes - Se obtuvieron 10 estudiantes
+2025-10-28 14:48:50 - app.crud.estudiante - INFO - logging.py:277 - wrapper - get_estudiantes ejecutado en 0.0040 segundos
+2025-10-28 14:48:50 - app.routers.estudiantes - INFO - estudiantes.py:135 - read_estudiantes - Se obtuvieron 10 estudiantes
+2025-10-28 14:48:50 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /estudiantes/ - Status: 200 - Tiempo: 0.0112s
+2025-10-28 14:48:53 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /estudiantes/
+2025-10-28 14:48:53 - app.routers.estudiantes - INFO - estudiantes.py:131 - read_estudiantes - Obteniendo lista de estudiantes con skip=0, limit=100
+2025-10-28 14:48:53 - app.crud.estudiante - INFO - estudiante.py:118 - get_estudiantes - Obteniendo estudiantes con skip=0, limit=100
+2025-10-28 14:48:53 - app.crud.estudiante - INFO - estudiante.py:130 - get_estudiantes - Se obtuvieron 10 estudiantes
+2025-10-28 14:48:53 - app.crud.estudiante - INFO - logging.py:277 - wrapper - get_estudiantes ejecutado en 0.0029 segundos
+2025-10-28 14:48:53 - app.routers.estudiantes - INFO - estudiantes.py:135 - read_estudiantes - Se obtuvieron 10 estudiantes
+2025-10-28 14:48:53 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /estudiantes/ - Status: 200 - Tiempo: 0.0091s
+2025-10-28 14:48:58 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /pagos/
+2025-10-28 14:48:58 - app.routers.pagos - INFO - pagos.py:166 - read_pagos - Obteniendo lista de pagos con skip=0, limit=100
+2025-10-28 14:48:58 - app.crud.pago - INFO - pago.py:154 - get_pagos - Obteniendo pagos con skip=0, limit=100
+2025-10-28 14:48:58 - app.crud.pago - INFO - pago.py:166 - get_pagos - Se obtuvieron 0 pagos
+2025-10-28 14:48:58 - app.crud.pago - INFO - logging.py:277 - wrapper - get_pagos ejecutado en 0.0057 segundos
+2025-10-28 14:48:58 - app.routers.pagos - INFO - pagos.py:171 - read_pagos - Se obtuvieron 0 pagos
+2025-10-28 14:48:58 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /pagos/ - Status: 200 - Tiempo: 0.0139s
+2025-10-28 14:49:04 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /bloqueos/
+2025-10-28 14:49:04 - app.routers.bloqueos - INFO - bloqueos.py:197 - read_bloqueos - Obteniendo lista de bloqueos con skip=0, limit=100
+2025-10-28 14:49:04 - app.crud.bloqueo - INFO - bloqueo.py:157 - get_bloqueos - Obteniendo bloqueos con skip=0, limit=100
+2025-10-28 14:49:04 - app.crud.bloqueo - INFO - bloqueo.py:169 - get_bloqueos - Se obtuvieron 0 bloqueos
+2025-10-28 14:49:04 - app.crud.bloqueo - INFO - logging.py:277 - wrapper - get_bloqueos ejecutado en 0.0050 segundos
+2025-10-28 14:49:04 - app.routers.bloqueos - INFO - bloqueos.py:201 - read_bloqueos - Se obtuvieron 0 bloqueos
+2025-10-28 14:49:04 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /bloqueos/ - Status: 200 - Tiempo: 0.0118s
+2025-10-28 14:49:13 - app.middleware - INFO - middleware.py:111 - dispatch - Request iniciado: GET /bloqueos/estudiante/RA0001
+2025-10-28 14:49:13 - app.routers.bloqueos - INFO - bloqueos.py:78 - read_bloqueos_estudiante - Obteniendo bloqueos del estudiante: RA0001
+2025-10-28 14:49:13 - app.crud.bloqueo - INFO - bloqueo.py:117 - get_bloqueos_by_estudiante - Obteniendo bloqueos del estudiante: RA0001
+2025-10-28 14:49:13 - app.crud.bloqueo - INFO - bloqueo.py:125 - get_bloqueos_by_estudiante - Se encontraron 0 bloqueos para el estudiante RA0001
+2025-10-28 14:49:13 - app.crud.bloqueo - INFO - logging.py:277 - wrapper - get_bloqueos_by_estudiante ejecutado en 0.0041 segundos
+2025-10-28 14:49:13 - app.routers.bloqueos - INFO - bloqueos.py:83 - read_bloqueos_estudiante - Se encontraron 0 bloqueos para el estudiante RA0001
+2025-10-28 14:49:13 - app.middleware - INFO - middleware.py:129 - dispatch - Request completado: GET /bloqueos/estudiante/RA0001 - Status: 200 - Tiempo: 0.0116s
+2025-10-28 14:49:25 - app.main - INFO - main.py:112 - shutdown_event - === MICROSERVICIO ESTUDIANTIL DETENIDO ===
+2025-10-28 14:49:25 - app.main - INFO - main.py:113 - shutdown_event - Cerrando conexiones y limpiando recursos...
+2025-10-28 14:49:25 - app.main - INFO - main.py:114 - shutdown_event - ===========================================
+2025-10-28 14:49:26 - app.config.logging - INFO - logging.py:218 - setup_logging - Sistema de logging configurado - Nivel: INFO
+2025-10-28 14:49:26 - app.main - INFO - main.py:23 - <module> - Creando tablas de base de datos...
+2025-10-28 14:49:26 - app.main - INFO - main.py:25 - <module> - Tablas de base de datos creadas exitosamente
+2025-10-28 14:49:26 - app.middleware - INFO - middleware.py:241 - configure_middleware - Middlewares configurados exitosamente
+2025-10-28 14:49:26 - app.main - INFO - main.py:45 - <module> - Aplicación FastAPI inicializada
+2025-10-28 14:49:26 - app.main - INFO - main.py:56 - <module> - CORS configurado
+2025-10-28 14:49:26 - app.main - INFO - main.py:64 - <module> - Routers incluidos exitosamente
+2025-10-28 14:49:26 - app.main - INFO - main.py:99 - startup_event - === MICROSERVICIO ESTUDIANTIL INICIADO ===
+2025-10-28 14:49:26 - app.main - INFO - main.py:100 - startup_event - Versión: 1.0.0
+2025-10-28 14:49:26 - app.main - INFO - main.py:101 - startup_event - Configuración de logging: ACTIVA
+2025-10-28 14:49:26 - app.main - INFO - main.py:102 - startup_event - Middleware de excepciones: ACTIVO
+2025-10-28 14:49:26 - app.main - INFO - main.py:103 - startup_event - Sistema de trazabilidad: ACTIVO
+2025-10-28 14:49:26 - app.main - INFO - main.py:104 - startup_event - ==========================================
